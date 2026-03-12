@@ -1,0 +1,11 @@
+{
+  "name": "pulldash-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "deno run -A src/server.ts"
+  },
+  "description": "mcp server for pulldash.deno.deno.net",
+  "license": "MIT"
+}
