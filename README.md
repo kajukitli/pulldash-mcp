@@ -1,6 +1,6 @@
 # pulldash-mcp
 
-mcp server for <http://pulldash.deno.deno.net|pulldash>
+mcp server for `pulldash.deno.deno.net`
 
 ## tools
 
@@ -14,7 +14,13 @@ mcp server for <http://pulldash.deno.deno.net|pulldash>
 ## run
 
 ```bash
-deno run -A src/server.ts
+deno task dev
+```
+
+## test
+
+```bash
+deno task test
 ```
 
 ## notes
